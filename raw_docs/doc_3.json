@@ -1,0 +1,8 @@
+{
+  "id": "doc_3",
+  "title": "Async Python",
+  "content": "Asyncio prevents I/O bottlenecks during API calls.",
+  "tags": [
+    "python"
+  ]
+}

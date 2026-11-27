@@ -1,0 +1,8 @@
+{
+  "id": "doc_7",
+  "title": "Fine-Tuning",
+  "content": "LoRA updates a small subset of adapter weights.",
+  "tags": [
+    "training"
+  ]
+}

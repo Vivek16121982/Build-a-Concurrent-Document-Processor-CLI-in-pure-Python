@@ -1,0 +1,9 @@
+{
+  "id": "doc_1",
+  "title": "Intro to RAG",
+  "content": "Retrieval-Augmented Generation combines search with LLMs.",
+  "tags": [
+    "ai",
+    "rag"
+  ]
+}

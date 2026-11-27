@@ -1,0 +1,8 @@
+{
+  "id": "doc_2",
+  "title": "Vector DBs",
+  "content": "Embeddings map text into high-dimensional vector space.",
+  "tags": [
+    "vectors"
+  ]
+}

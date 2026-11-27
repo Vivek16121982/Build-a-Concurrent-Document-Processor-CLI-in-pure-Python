@@ -1,0 +1,8 @@
+{
+  "id": "doc_5",
+  "title": "Prompt Engineering",
+  "content": "Structured outputs force models to return valid JSON.",
+  "tags": [
+    "llm"
+  ]
+}

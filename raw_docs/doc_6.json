@@ -1,0 +1,8 @@
+{
+  "id": "doc_6",
+  "title": "Tokenization",
+  "content": "LLMs read sub-word tokens rather than raw characters.",
+  "tags": [
+    "nlp"
+  ]
+}

@@ -1,0 +1,7 @@
+{"doc_id":"doc_1","title":"Intro to RAG","word_count":6,"status":"success","api_echo":"Received: Intro to RAG"}
+{"doc_id":"doc_2","title":"Vector DBs","word_count":7,"status":"success","api_echo":"Received: Vector DBs"}
+{"doc_id":"doc_3","title":"Async Python","word_count":7,"status":"success","api_echo":"Received: Async Python"}
+{"doc_id":"doc_5","title":"Prompt Engineering","word_count":8,"status":"success","api_echo":"Received: Prompt Engineering"}
+{"doc_id":"doc_6","title":"Tokenization","word_count":8,"status":"success","api_echo":"Received: Tokenization"}
+{"doc_id":"doc_7","title":"Fine-Tuning","word_count":8,"status":"success","api_echo":"Received: Fine-Tuning"}
+{"doc_id":"doc_8","title":"Agents","word_count":9,"status":"success","api_echo":"Received: Agents"}
